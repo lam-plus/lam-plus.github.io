@@ -262,29 +262,6 @@ people:
     github: https://github.com/LissCruz
     linkedin: ''
   active: true
-- id: arthur-canto-da-silva
-  name: Arthur Canto da Silva
-  group: undergraduate
-  order: 3
-  role: Estudante de Iniciação Científica
-  affiliation: Universidade Federal Fluminense
-  description: Graduando em Geofísica na UFF, com atuação em geologia marinha, sedimentologia e análise multiespectral.
-  areas:
-  - Análise Multiespectral
-  - Sedimentologia
-  keywords:
-  - Geofísica
-  - Geologia Marinha
-  - Sedimentologia
-  - Multiespectral
-  photo: /assets/img/team/arthur-canto-da-silva.png
-  links:
-    lattes: http://lattes.cnpq.br/3874374624380021
-    orcid: https://orcid.org/0009-0001-8465-2326
-    github: ''
-    linkedin: 'https://www.linkedin.com/in/arthur-canto-688787312?utm_source=share_via&utm_content=profile&utm_medium=member_android'
-    email: 'arthurcs@id.uff.br'
-  active: true
 - id: thaynara-flores-carvalho-da-silva
   name: Thaynara Flores Carvalho da Silva
   group: undergraduate
