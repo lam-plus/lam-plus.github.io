@@ -1,0 +1,45 @@
+{
+  "name": "Luan Duque Afonso Cardoso",
+  "role": {
+    "pt": "Estagiário",
+    "en": "Trainee"
+  },
+  "affiliation": {
+    "pt": "Universidade Federal Fluminense",
+    "en": "Fluminense Federal University"
+  },
+  "description": {
+    "pt": "Graduando em Geofísica pela Universidade Federal Fluminense (UFF), com experiência em imageamento hiperespectral (HSI) e Microscopia Eletrônica de Varredura com Espectroscopia por Dispersão de Energia (MEV-EDS).",
+    "en": "Undergraduate student in Geophysics at Fluminense Federal University (UFF), with experience in hyperspectral imaging (HSI) and Scanning Electron Microscopy with Energy Dispersive X-ray Spectroscopy (SEM-EDS)."
+  },
+  "areas": {
+    "pt": [
+      "Geofísica"
+    ],
+    "en": [
+      "Geophysics"
+    ]
+  },
+  "keywords": {
+    "pt": [
+      "Mineralogia-espectral"
+    ],
+    "en": [
+      "Spectral-Mineralogy"
+    ]
+  },
+  "links": {
+    "lattes": "http://lattes.cnpq.br/5513886079158323",
+    "orcid": "",
+    "github": "",
+    "linkedin": "",
+    "email": "luand@id.uff.br"
+  },
+  "photo": {
+    "filename": "luan-duque-afonso-cardoso.png",
+    "mime_type": "image/png",
+    "width": 800,
+    "height": 800,
+    "size_bytes": 479840
+  }
+}
